@@ -16,6 +16,7 @@ export interface Practitioner {
   lng: number;
 }
 
+// Before adding or updating a listing: pnpm --filter @workspace/dod-treatments check:practitioners
 export const practitioners: Practitioner[] = [
   {
     id: 'p2',
