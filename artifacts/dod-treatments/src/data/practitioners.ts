@@ -411,4 +411,21 @@ export const practitioners: Practitioner[] = [
     lat: 51.05,
     lng: -114.07,
   },
+  {
+    id: 'p30',
+    fullName: 'Magdalena Arcos',
+    clinicName: 'Toronto Health And Healing',
+    address: '3964 Dufferin St.',
+    cityStateCountry: 'Toronto, ON, Canada',
+    phone: '+1 416-669-9351',
+    email: 'Arcos.msn@gmail.com',
+    website: 'https://www.torontohealthandhealing.com',
+    treatments: ['CellSonic Regeneration', 'Wolfe Non Surgical', 'Vitamin D Light', 'Perfect Day Consultation', 'Centropix Mats'],
+    devices: ['CellSonic Regeneration', 'Vitamin D Light', 'Centropix Mats'],
+    certifications: ['Wolfe Non Surgical Certified', 'Whole Life Health Certified', "Women's Pelvic Restoration", 'Whole Life Health Online'],
+    trainingInfo: 'Wolfe Non Surgical: reported 2x; dates listed: October 2022, June 2023 and January 2025. Locations listed: Toronto/Barrie, Ontario, and Ixtapa, Mexico. | Whole Life Health: 2x in Toronto/Barrie, Ontario, and 1x in Ixtapa, Mexico (January 2025). | Assisted with Wolfe Non Surgical once in Toronto (September 2025). | Whole Life Health Online (2026).',
+    // City-level marker; the street address is displayed in the listing.
+    lat: 43.65,
+    lng: -79.38,
+  },
 ];
