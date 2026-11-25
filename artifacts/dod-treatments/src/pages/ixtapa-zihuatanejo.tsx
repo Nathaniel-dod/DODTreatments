@@ -269,13 +269,13 @@ export default function IxtapaZihuatanejo() {
           <div className="mx-auto max-w-5xl">
             <div className="mb-8 text-center">
               <p className="mb-3 text-xs font-semibold uppercase tracking-[0.2em] text-primary">A Guest’s Experience</p>
-              <h2 className="text-3xl font-bold leading-tight gold-gradient md:text-4xl">Blaize’s Six-Week Stay at DOD5Star</h2>
+              <h2 className="text-3xl font-bold leading-tight gold-gradient md:text-4xl">Blaise’s Six-Week Stay at DOD5Star</h2>
             </div>
             <div className="grid gap-6 md:grid-cols-2">
               <figure className="overflow-hidden rounded-2xl border border-primary/20 bg-card/40">
                 <img
                   src={`${import.meta.env.BASE_URL}images/blaize-before.webp`}
-                  alt="Blaize resting in a hospital bed with a loved one before his stay"
+                  alt="Blaise resting in a hospital bed with a loved one before his stay"
                   width={900}
                   height={1200}
                   loading="lazy"
@@ -286,7 +286,7 @@ export default function IxtapaZihuatanejo() {
               <figure className="overflow-hidden rounded-2xl border border-primary/20 bg-card/40">
                 <img
                   src={`${import.meta.env.BASE_URL}images/blaize-after.webp`}
-                  alt="Blaize standing with two women after his six-week stay at DOD5Star"
+                  alt="Blaise standing with two women after his six-week stay at DOD5Star"
                   width={900}
                   height={1200}
                   loading="lazy"
@@ -296,11 +296,11 @@ export default function IxtapaZihuatanejo() {
               </figure>
             </div>
             <div className="mt-8">
-              <h3 className="mb-4 text-center text-xl font-semibold text-primary">Watch Blaize’s Experience</h3>
+              <h3 className="mb-4 text-center text-xl font-semibold text-primary">Watch Blaise’s Experience</h3>
               <div className="aspect-video overflow-hidden rounded-2xl border border-primary/20 bg-black">
                 <iframe
                   src="https://www.youtube-nocookie.com/embed/rJgGdJxT3q4"
-                  title="Blaize’s DOD5Star guest experience"
+                  title="Blaise’s DOD5Star guest experience"
                   className="h-full w-full border-0"
                   loading="lazy"
                   allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
