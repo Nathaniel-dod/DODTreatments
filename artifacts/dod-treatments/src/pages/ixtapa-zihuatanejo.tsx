@@ -299,7 +299,7 @@ export default function IxtapaZihuatanejo() {
               <h3 className="mb-4 text-center text-xl font-semibold text-primary">Watch Blaize’s Experience</h3>
               <div className="aspect-video overflow-hidden rounded-2xl border border-primary/20 bg-black">
                 <iframe
-                  src="https://www.youtube-nocookie.com/embed/-ZCYWaVn9yc"
+                  src="https://www.youtube-nocookie.com/embed/rJgGdJxT3q4"
                   title="Blaize’s DOD5Star guest experience"
                   className="h-full w-full border-0"
                   loading="lazy"
@@ -309,7 +309,7 @@ export default function IxtapaZihuatanejo() {
                 />
               </div>
               <p className="mt-3 text-center text-sm">
-                <a href="https://www.youtube.com/watch?v=-ZCYWaVn9yc" target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-4 hover:text-primary/80">
+                <a href="https://www.youtube.com/watch?v=rJgGdJxT3q4" target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-4 hover:text-primary/80">
                   Watch on YouTube
                 </a>
               </p>
