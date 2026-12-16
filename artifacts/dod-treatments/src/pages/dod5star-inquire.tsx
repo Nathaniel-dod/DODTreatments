@@ -1,3 +1,4 @@
+import { guidePath, OffSiteGuidance } from '@/components/NearbyHotels';
 import { Seo } from '@/components/Seo';
 import { Link } from 'wouter';
 import { Dod5StarNav } from '@/components/Dod5StarNav';
@@ -56,11 +57,9 @@ export default function Dod5StarInquire() {
               </p>
             </aside>
             <div className="mb-6 rounded-2xl border border-primary/20 p-6">
-              <h2 className="text-xl font-semibold text-primary">Staying at a Nearby Hotel?</h2>
-              <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
-                You’re welcome to visit for scheduled treatments. Treatment rates are slightly higher for guests staying outside the retreat house, and the additional wellness devices included for house guests are not included. Our team will confirm your rates before booking.
-              </p>
-              <Link href="/clinics/ixtapa-zihuatanejo/residence#nearby-hotels" className="mt-4 inline-block text-sm font-semibold text-primary underline underline-offset-4">Explore Nearby Hotel Options</Link>
+              <h2 className="text-xl font-semibold text-primary">Staying at a Hotel or Private Rental?</h2>
+              <OffSiteGuidance />
+              <Link href={guidePath} className="mt-4 inline-block text-sm font-semibold text-primary underline underline-offset-4">Explore Hotels &amp; Rentals in Ixtapa</Link>
             </div>
             <InquiryForm
               defaultType="clinic"

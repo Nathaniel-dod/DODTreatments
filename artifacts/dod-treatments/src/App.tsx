@@ -23,6 +23,7 @@ import OligoHeavyMetalScan from '@/pages/oligo-heavy-metal-scan';
 import WholeBodyThermography from '@/pages/whole-body-thermography';
 import Clinics from '@/pages/clinics';
 import IxtapaZihuatanejo from '@/pages/ixtapa-zihuatanejo';
+import Dod5StarStays from '@/pages/dod5star-stays';
 import Dod5StarResidence from '@/pages/dod5star-residence';
 import Dod5StarTreatments from '@/pages/dod5star-treatments';
 import Dod5StarTeam from '@/pages/dod5star-team';
@@ -81,6 +82,7 @@ function Router() {
           </Route>
           <Route path="/clinics" component={Clinics} />
           <Route path="/clinics/ixtapa-zihuatanejo" component={IxtapaZihuatanejo} />
+          <Route path="/clinics/ixtapa-zihuatanejo/where-to-stay" component={Dod5StarStays} />
           <Route path="/clinics/ixtapa-zihuatanejo/residence" component={Dod5StarResidence} />
           <Route path="/clinics/ixtapa-zihuatanejo/treatments" component={Dod5StarTreatments} />
           <Route path="/clinics/ixtapa-zihuatanejo/treatments/wolfe-non-surgical">

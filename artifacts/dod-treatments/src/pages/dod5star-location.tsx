@@ -1,3 +1,4 @@
+import { guidePath } from '@/components/NearbyHotels';
 import { Link } from 'wouter';
 import { ExternalLink, MapPin, Play } from 'lucide-react';
 import { Seo } from '@/components/Seo';
@@ -183,6 +184,7 @@ export default function Dod5StarLocation() {
           </div>
 
           <div className="mt-10 text-center">
+            <p className="mb-5">Looking for accommodation? <Link href={guidePath} className="font-semibold text-primary underline underline-offset-4">Where to Stay in Ixtapa</Link></p>
             <Link href="/clinics/ixtapa-zihuatanejo/inquire">
               <Button size="lg" variant="outline" className="border-primary/60 hover:bg-primary/15">
                 Plan Your Stay
