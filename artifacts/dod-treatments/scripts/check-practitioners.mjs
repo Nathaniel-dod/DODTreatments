@@ -1,5 +1,12 @@
-import { pathToFileURL } from 'node:url';
-import { practitioners } from '../src/data/practitioners.ts';
+import { fileURLToPath, pathToFileURL } from 'node:url';
+import { runnerImport } from 'vite';
+
+// Use the app's TypeScript loader even on build hosts without native TS support.
+export async function loadPractitioners() {
+  const file = fileURLToPath(new URL('../src/data/practitioners.ts', import.meta.url));
+  const { module } = await runnerImport(file, { configFile: false });
+  return module.practitioners;
+}
 
 function normalizeName(name) {
   return name.normalize('NFKC').toLowerCase().replaceAll('&', 'and').replace(/[^\p{L}\p{M}\p{N}]/gu, '');
@@ -39,6 +46,7 @@ export function checkPractitioners(listings) {
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
+  const practitioners = await loadPractitioners();
   const { errors, warnings } = checkPractitioners(practitioners);
   for (const message of errors) console.error(`Error: ${message}`);
   for (const message of warnings) console.warn(`Review: ${message}`);

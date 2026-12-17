@@ -1,7 +1,6 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { practitioners } from '../src/data/practitioners.ts';
-import { checkPractitioners } from './check-practitioners.mjs';
+import { checkPractitioners, loadPractitioners } from './check-practitioners.mjs';
 
 const listing = {
   id: 'a',
@@ -10,7 +9,9 @@ const listing = {
   cityStateCountry: 'Calgary, AB, Canada',
 };
 
-test('all map listings have unique, nonblank IDs', () => {
+test('all map listings have unique, nonblank IDs', async () => {
+  const practitioners = await loadPractitioners();
+  assert.ok(practitioners.length > 0);
   assert.deepEqual(checkPractitioners(practitioners).errors, []);
 });
 
