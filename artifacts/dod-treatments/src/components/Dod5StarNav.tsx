@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import { Link, useLocation } from 'wouter';
 import { ArrowUpRight, Menu, X } from 'lucide-react';
-import dod5StarLogo from '../../../../attached_assets/5star_logo_1788800787470.png';
+import dod5StarLogo from '../assets/dod5star-logo.png';
 
 const items = [
   { name: 'Welcome', href: '/clinics/ixtapa-zihuatanejo' },
